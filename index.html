@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบประเมินผลสัมฤทธิ์การเรียน</title>
+    <meta name="description" content="ระบบสำหรับประเมินผลสัมฤทธิ์การเรียนของนักเรียน">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ระบบประเมินผลสัมฤทธิ์การเรียน</h1>
+            <p>บันทึกและประเมินผลคะแนนของนักเรียน</p>
+        </header>
+
+        <div class="main-content">
+            <div class="card form-section">
+                <h2>เพิ่มข้อมูลผลการเรียน</h2>
+                <form id="evaluationForm">
+                    <div class="form-group">
+                        <label for="studentId">รหัสนักเรียน</label>
+                        <input type="text" id="studentId" required placeholder="เช่น 66001">
+                    </div>
+                    <div class="form-group">
+                        <label for="studentName">ชื่อ-นามสกุล</label>
+                        <input type="text" id="studentName" required placeholder="ชื่อ นามสกุล">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">วิชา</label>
+                        <input type="text" id="subject" required placeholder="เช่น คณิตศาสตร์">
+                    </div>
+                    <div class="form-group">
+                        <label for="score">คะแนน (0-100)</label>
+                        <input type="number" id="score" min="0" max="100" required placeholder="กรอกคะแนน">
+                    </div>
+                    <button type="submit" class="btn-submit">บันทึกและประเมินผล</button>
+                </form>
+            </div>
+
+            <div class="card table-section">
+                <h2>รายงานผลสัมฤทธิ์</h2>
+                <div class="table-responsive">
+                    <table id="resultsTable">
+                        <thead>
+                            <tr>
+                                <th>รหัสนักเรียน</th>
+                                <th>ชื่อ-นามสกุล</th>
+                                <th>วิชา</th>
+                                <th>คะแนน</th>
+                                <th>เกรด</th>
+                                <th>ผลการประเมิน</th>
+                                <th>จัดการ</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <!-- Data will be populated here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
